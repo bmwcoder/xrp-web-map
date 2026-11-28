@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-11-28T10:34:25-05:00",
+  "updated": "2026-11-28T18:32:08-05:00",
   "version": 3
  },
  "nodes": [
@@ -95547,8 +95547,8 @@
   {
    "from": "dekabank",
    "to": "ripple-custody",
-   "label": "institutional crypto trading & custody built on Ripple Custody (Ripple, 2025-02-24); whether the Sparkassen retail offer runs on it is unverified",
-   "grade": "A",
+   "label": "institutional crypto trading & custody built on Ripple Custody (per Ripple, 2025-02-24; METACO's Jan 2023 release, before Ripple acquired it, says DekaBank selected Harmonize); whether the Sparkassen retail offer runs on it is unverified",
+   "grade": "B",
    "strength": 3,
    "key": false,
    "source": "https://x.com/Ripple/status/1894086890220839000",
@@ -101740,11 +101740,11 @@
   {
    "from": "privy",
    "to": "ripple",
-   "label": "XRPL wallet launch announced jointly with Ripple (@Ripple post, 2026-10-13)",
+   "label": "partnering with Ripple to bring Privy wallets to the XRPL (Privy's own blog, Oct 13 2026)",
    "grade": "A",
    "strength": 3,
    "key": false,
-   "source": "https://x.com/Ripple/status/2110047614922375447",
+   "source": "https://privy.io/blog/building-payments-and-agentic-commerce-with-the-xrp-ledger",
    "side": "supports",
    "added": "2026-10-23T10:28:22-04:00"
   },
@@ -102147,11 +102147,11 @@
   {
    "from": "ripple",
    "to": "crossriver",
-   "label": "2026 partnership: Cross River to support RLUSD (@Ripple 'We're partnering with @CrossRiverBank', 2026-10-15)",
+   "label": "2026 partnership: Cross River integrates RLUSD on the XRP Ledger into its Core Operating System (Cross River's own release, Oct 15 2026)",
    "grade": "A",
    "strength": 4,
    "key": false,
-   "source": "https://x.com/Ripple/status/2110740236749717712",
+   "source": "https://www.crossriver.com/newsroom/cross-river-embeds-ripple-usd-stablecoin-on-the-xrp-ledger-into-its-core-banking-infrastructure-expanding-faster-payment-capabilities-for-businesses",
    "side": "supports",
    "added": "2026-10-23T10:28:22-04:00"
   },
