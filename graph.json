@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-11-28T18:32:08-05:00",
+  "updated": "2026-11-28T20:33:53-05:00",
   "version": 3
  },
  "nodes": [
@@ -31201,10 +31201,11 @@
    "label": "GraniteShares ETF Trust",
    "type": "etf",
    "handle": "",
-   "summary": "SEC-registered ETF trust (CIK 1689873). On Oct 26 2026 it filed a 485BXT delaying Post-Effective Amendment No. 107 (3x Long/Short Bitcoin, Ether, Solana and XRP Daily ETFs) to Nov 30, 2026.",
+   "summary": "SEC-registered ETF trust (CIK 1689873). On Oct 26 2026 it filed a 485BXT delaying Post-Effective Amendment No. 107 (3x Long/Short Bitcoin, Ether, Solana and XRP Daily ETFs) to Nov 30, 2026; a further 485BXT filed Nov 27 2026 (PEA No. 770) moves it to Dec 31, 2026.",
    "grade": "A",
    "sources": [
-    "https://www.sec.gov/Archives/edgar/data/1689873/000149315226048400/form485bxt.htm"
+    "https://www.sec.gov/Archives/edgar/data/1689873/000149315226048400/form485bxt.htm",
+    "https://www.sec.gov/Archives/edgar/data/1689873/000149315226054348/form485bxt.htm"
    ],
    "added": "2026-10-26T14:23:36-04:00",
    "sector": "etfs"
@@ -103478,11 +103479,11 @@
   {
    "from": "graniteshares-etf-trust",
    "to": "xrp",
-   "label": "485BXT (2026-10-26) delays PEA No. 107 for 3x Long/Short XRP Daily ETFs to 2026-11-30",
+   "label": "485BXT (2026-11-27, PEA No. 770) delays PEA No. 107 for 3x Long/Short XRP Daily ETFs to 2026-12-31",
    "grade": "A",
    "strength": 1,
    "key": false,
-   "source": "https://www.sec.gov/Archives/edgar/data/1689873/000149315226048400/form485bxt.htm",
+   "source": "https://www.sec.gov/Archives/edgar/data/1689873/000149315226054348/form485bxt.htm",
    "side": "neutral",
    "added": "2026-10-26T14:23:36-04:00"
   },
