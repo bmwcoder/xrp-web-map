@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-11-29T06:07:19-05:00",
+  "updated": "2026-11-29T11:35:19-05:00",
   "version": 3
  },
  "nodes": [
@@ -32471,6 +32471,30 @@
     "https://valor.globo.com/financas/criptomoedas/noticia/2026/11/27/bolsa-e-bancos-se-unem-para-criar-stablecoin-em-reais.ghtml"
    ],
    "added": "2026-11-27T08:27:14-05:00"
+  },
+  {
+   "id": "senate-dems-reg-crypto-letter-2026-11-24",
+   "label": "Warren / Van Hollen / Smith letter to SEC on Regulation Crypto Assets (2026-11-24)",
+   "type": "event",
+   "handle": "",
+   "summary": "Nov 24 2026 letter to SEC Chair Atkins on File S7-2026-27, signed by Sen. Elizabeth Warren (Ranking Member, Senate Banking), Sen. Chris Van Hollen and Sen. Tina Smith (read on sec.gov). It urges the SEC to rescind the proposal, citing four problems: offering exemptions with no SEC review and no financial statements in some cases; pre-emption of state registration; exceeding SEC authority and front-running legislation; and undermining Supreme Court precedent on SEC jurisdiction. No XRP or Ripple mention. A companion letter the same day (Van Hollen, Warren, Smith, Reed; File 4-927) asks the SEC to withdraw the Sept 17 tokenized-stock exemptive order and names no XRPL.",
+   "grade": "A",
+   "sources": [
+    "https://www.sec.gov/comments/S7-2026-27/s7202627-1163299-4118046.pdf"
+   ],
+   "added": "2026-11-29T11:33:30-05:00"
+  },
+  {
+   "id": "afref",
+   "label": "Americans for Financial Reform Education Fund (AFREF)",
+   "type": "community",
+   "handle": "",
+   "summary": "Nonprofit coalition of 200+ consumer, civil-rights, labor and investor groups. S7-2026-27 letter dated 2026-10-20 (posted Oct 21) OPPOSES the proposal: 'The SEC should withdraw the proposed rule'; calls it dangerous for investor protection and cites Judge Torres's 2023 SEC v. Ripple ruling only as a 'stark outlier'. XRP appears only in that citation.",
+   "grade": "A",
+   "sources": [
+    "https://www.sec.gov/comments/S7-2026-27/s7202627-1103739-3883526.pdf"
+   ],
+   "added": "2026-11-29T11:33:30-05:00"
   }
  ],
  "edges": [
@@ -77541,8 +77565,8 @@
   {
    "from": "world-central-kitchen",
    "to": "rlusd",
-   "label": "pilots Ripple Payments + RLUSD (Ripple, Oct 30 2025)",
-   "grade": "A",
+   "label": "pilots Ripple Payments + RLUSD (per Ripple, Oct 30 2025; Rippleworks, a Ripple-affiliated entity, repeats it; World Central Kitchen's own site does not mention it)",
+   "grade": "B",
    "strength": 2,
    "key": false,
    "source": "https://ripple.com/ripple-press/global-nonprofits-use-ripple-payments-rippleusd-to-move-money-faster-and-drive-real-world-impact/",
@@ -91610,8 +91634,8 @@
   {
    "from": "tr-cmb",
    "to": "ripple-custody",
-   "label": "Ripple says it is the only infra provider meeting CMB institutional-custodian requirements (Ripple claim, 2026-10-05)",
-   "grade": "A",
+   "label": "per Ripple (2026-10-05; restated in Ripple's Nov 25 2026 Yapı Kredi release): the only infra provider meeting CMB institutional-custodian requirements; SPK's own provisional list (read Nov 29) names no custody technology",
+   "grade": "B",
    "strength": 1,
    "key": false,
    "source": "https://ripple.com/insights/how-tuerkiye-has-become-a-digital-assets-hub/",
@@ -92259,8 +92283,8 @@
   {
    "from": "superscrypt",
    "to": "xrpl-grants",
-   "label": "named venture partner in the 2026 distributed XRPL funding model (Ripple, Feb 26 2026)",
-   "grade": "A",
+   "label": "named venture partner in the 2026 distributed XRPL funding model (per Ripple, Feb 26 2026; xrplgrants.org does not name it; Superscrypt's own site does not mention it)",
+   "grade": "B",
    "strength": 2,
    "key": false,
    "source": "https://ripple.com/insights/supporting-innovation-on-the-xrp-ledger/",
@@ -92270,8 +92294,8 @@
   {
    "from": "new-form-capital",
    "to": "xrpl-grants",
-   "label": "named venture partner in the 2026 distributed XRPL funding model (Ripple, Feb 26 2026)",
-   "grade": "A",
+   "label": "named venture partner in the 2026 distributed XRPL funding model (per Ripple, Feb 26 2026; xrplgrants.org does not name it; New Form Capital's own site was unreadable from the box)",
+   "grade": "B",
    "strength": 2,
    "key": false,
    "source": "https://ripple.com/insights/supporting-innovation-on-the-xrp-ledger/",
@@ -108161,6 +108185,39 @@
    "source": "https://cdn.sanity.io/files/ior4a5y3/production/cde668014d46ea16250f8eda81d4785b87f31105.pdf/RLUSD_Attestation_Report_-_October_2026%20Final.pdf",
    "side": "neutral",
    "added": "2026-11-29T02:34:56-05:00"
+  },
+  {
+   "from": "senate-dems-reg-crypto-letter-2026-11-24",
+   "to": "reg-crypto-assets",
+   "label": "letter 2026-11-24 (Sens. Warren, Van Hollen, Smith): 'urge the SEC to rescind' the proposal; says it exempts crypto offerings from SEC review, preempts state registration and exceeds SEC authority; no XRP or Ripple mention",
+   "grade": "A",
+   "strength": 3,
+   "key": false,
+   "source": "https://www.sec.gov/comments/S7-2026-27/s7202627-1163299-4118046.pdf",
+   "side": "contradicts",
+   "added": "2026-11-29T11:33:30-05:00"
+  },
+  {
+   "from": "afref",
+   "to": "reg-crypto-assets",
+   "label": "comment 2026-10-20 (posted Oct 21): OPPOSED, 'The SEC should withdraw the proposed rule'; cites SEC v. Ripple only as an outlier ruling",
+   "grade": "A",
+   "strength": 3,
+   "key": false,
+   "source": "https://www.sec.gov/comments/S7-2026-27/s7202627-1103739-3883526.pdf",
+   "side": "contradicts",
+   "added": "2026-11-29T11:33:30-05:00"
+  },
+  {
+   "from": "xrpcafe",
+   "to": "xrpl",
+   "label": "Launchpad wallet exploit, ~19,400 XRP, Nov 27-28, 2026 (per xrp.cafe)",
+   "grade": "A",
+   "strength": 1,
+   "key": false,
+   "source": "https://x.com/xrpcafe/status/2126598823493468446",
+   "side": "neutral",
+   "added": "2026-11-29T11:33:30-05:00"
   }
  ]
 }
