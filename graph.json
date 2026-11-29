@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-11-28T20:33:53-05:00",
+  "updated": "2026-11-29T02:36:11-05:00",
   "version": 3
  },
  "nodes": [
@@ -108150,6 +108150,17 @@
    "source": "https://ripple.com/ripple-press/ripple-prime-secures-usd200-million-debt-facility-from-neuberger-specialty-finance-to-expand-capacity/",
    "side": "supports",
    "added": "2026-11-27T18:30:03-05:00"
+  },
+  {
+   "from": "robinhood",
+   "to": "rlusd",
+   "label": "Robinhood (chain) is listed among the NYDFS-approved RLUSD networks in the Deloitte-examined October 2026 RLUSD reserve report (report dates Oct 13 and Oct 30, 2026; report dated Nov 23, 2026); it was not in the September 2026 report's list",
+   "grade": "A",
+   "strength": 3,
+   "key": false,
+   "source": "https://cdn.sanity.io/files/ior4a5y3/production/cde668014d46ea16250f8eda81d4785b87f31105.pdf/RLUSD_Attestation_Report_-_October_2026%20Final.pdf",
+   "side": "neutral",
+   "added": "2026-11-29T02:34:56-05:00"
   }
  ]
 }
