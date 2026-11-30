@@ -2,157 +2,157 @@
  "schema": 2,
  "mode": "full",
  "as_of": {
-  "ledger_index": 108647957,
-  "ledger_close_utc": "2026-11-29T10:26:50Z",
-  "ledger_close_et": "2026-11-29T05:26:50-05:00",
-  "xrpscan_snapshot_utc": "2026-11-28T21:27:31Z"
+  "ledger_index": 108669815,
+  "ledger_close_utc": "2026-11-30T10:03:01Z",
+  "ledger_close_et": "2026-11-30T05:03:01-05:00",
+  "xrpscan_snapshot_utc": "2026-11-29T21:27:31Z"
  },
- "generated_et": "2026-11-29T05:54:59-05:00",
- "accounts_total": 8387488,
- "coverage": "All 8,387,488 XRP Ledger accounts in validated ledger #108,647,957 were read. Tiers use the XRP in each account itself; the 31,245,185,523 XRP held in escrow (nearly all Ripple's) is not in any account balance and is not counted in the tiers.",
+ "generated_et": "2026-11-30T05:26:38-05:00",
+ "accounts_total": 8389922,
+ "coverage": "All 8,389,922 XRP Ledger accounts in validated ledger #108,669,815 were read. Tiers use the XRP in each account itself; the 31,245,181,939 XRP held in escrow (nearly all Ripple's) is not in any account balance and is not counted in the tiers.",
  "supply": {
-  "total_xrp": 99985532031,
-  "escrowed_xrp": 31245185523,
-  "burned_xrp": 14467699,
-  "in_accounts_xrp": 68740258884
+  "total_xrp": 99985531323,
+  "escrowed_xrp": 31245181939,
+  "burned_xrp": 14468243,
+  "in_accounts_xrp": 68740261754
  },
  "tiers": [
   {
    "tier": "Top 10%",
    "pct": 10,
-   "accounts": 838748,
+   "accounts": 838992,
    "covered": true,
-   "min_xrp": 2060.1,
-   "total_xrp": 67810439357,
+   "min_xrp": 2060.08,
+   "total_xrp": 67810159143,
    "share_of_supply_pct": 67.82,
-   "max_xrp": 2594.37
+   "max_xrp": 2594.42
   },
   {
    "tier": "Top 9%",
    "pct": 9,
-   "accounts": 754873,
+   "accounts": 755092,
    "covered": true,
-   "min_xrp": 2594.37,
-   "total_xrp": 67616036035,
+   "min_xrp": 2594.42,
+   "total_xrp": 67615706293,
    "share_of_supply_pct": 67.63,
-   "max_xrp": 3281.01
+   "max_xrp": 3281.13
   },
   {
    "tier": "Top 8%",
    "pct": 8,
-   "accounts": 670999,
+   "accounts": 671193,
    "covered": true,
-   "min_xrp": 3281.01,
-   "total_xrp": 67369160446,
+   "min_xrp": 3281.13,
+   "total_xrp": 67368753644,
    "share_of_supply_pct": 67.38,
-   "max_xrp": 4248.91
+   "max_xrp": 4248.25
   },
   {
    "tier": "Top 7%",
    "pct": 7,
-   "accounts": 587124,
+   "accounts": 587294,
    "covered": true,
-   "min_xrp": 4248.91,
-   "total_xrp": 67053611629,
+   "min_xrp": 4248.25,
+   "total_xrp": 67053121608,
    "share_of_supply_pct": 67.06,
-   "max_xrp": 5325.9
+   "max_xrp": 5325.42
   },
   {
    "tier": "Top 6%",
    "pct": 6,
-   "accounts": 503249,
+   "accounts": 503395,
    "covered": true,
-   "min_xrp": 5325.9,
-   "total_xrp": 66648245436,
+   "min_xrp": 5325.42,
+   "total_xrp": 66647666695,
    "share_of_supply_pct": 66.66,
-   "max_xrp": 7219.47
+   "max_xrp": 7217.69
   },
   {
    "tier": "Top 5%",
    "pct": 5,
-   "accounts": 419374,
+   "accounts": 419496,
    "covered": true,
-   "min_xrp": 7219.47,
-   "total_xrp": 66126409681,
+   "min_xrp": 7217.69,
+   "total_xrp": 66125765499,
    "share_of_supply_pct": 66.14,
-   "max_xrp": 10003.96
+   "max_xrp": 10003.91
   },
   {
    "tier": "Top 4%",
    "pct": 4,
-   "accounts": 335499,
+   "accounts": 335596,
    "covered": true,
-   "min_xrp": 10003.96,
-   "total_xrp": 65397350986,
+   "min_xrp": 10003.91,
+   "total_xrp": 65396605934,
    "share_of_supply_pct": 65.41,
-   "max_xrp": 13585.27
+   "max_xrp": 13584.3
   },
   {
    "tier": "Top 3%",
    "pct": 3,
-   "accounts": 251624,
+   "accounts": 251697,
    "covered": true,
-   "min_xrp": 13585.27,
-   "total_xrp": 64449261779,
+   "min_xrp": 13584.3,
+   "total_xrp": 64448282324,
    "share_of_supply_pct": 64.46,
-   "max_xrp": 21200.36
+   "max_xrp": 21199.4
   },
   {
    "tier": "Top 2%",
    "pct": 2,
-   "accounts": 167749,
+   "accounts": 167798,
    "covered": true,
-   "min_xrp": 21200.36,
-   "total_xrp": 63002263121,
+   "min_xrp": 21199.4,
+   "total_xrp": 63000986293,
    "share_of_supply_pct": 63.01,
-   "max_xrp": 43173.4
+   "max_xrp": 43154.34
   },
   {
    "tier": "Top 1%",
    "pct": 1,
-   "accounts": 83874,
+   "accounts": 83899,
    "covered": true,
-   "min_xrp": 43173.4,
-   "total_xrp": 60488313888,
+   "min_xrp": 43154.34,
+   "total_xrp": 60486997752,
    "share_of_supply_pct": 60.5,
-   "max_xrp": 78374.68
+   "max_xrp": 78321.11
   },
   {
    "tier": "Top 0.5%",
    "pct": 0.5,
-   "accounts": 41937,
+   "accounts": 41949,
    "covered": true,
-   "min_xrp": 78374.68,
-   "total_xrp": 58118023480,
+   "min_xrp": 78321.11,
+   "total_xrp": 58116809470,
    "share_of_supply_pct": 58.13,
-   "max_xrp": 270001.74
+   "max_xrp": 269010.0
   },
   {
    "tier": "Top 0.1%",
    "pct": 0.1,
-   "accounts": 8387,
+   "accounts": 8389,
    "covered": true,
-   "min_xrp": 270001.74,
-   "total_xrp": 53749933725,
+   "min_xrp": 269010.0,
+   "total_xrp": 53750292431,
    "share_of_supply_pct": 53.76,
-   "max_xrp": 3625001.2
+   "max_xrp": 3611796.01
   },
   {
    "tier": "Top 0.01%",
    "pct": 0.01,
    "accounts": 838,
    "covered": true,
-   "min_xrp": 3625001.2,
-   "total_xrp": 48633737587,
-   "share_of_supply_pct": 48.64,
+   "min_xrp": 3611796.01,
+   "total_xrp": 48644773002,
+   "share_of_supply_pct": 48.65,
    "max_xrp": null
   }
  ],
  "crosschecks": [
   {
    "check": "ledger total_coins (xrplcluster) vs XRPScan total_coins",
-   "value": 99985532030768672,
-   "reference": 99985532301140837,
+   "value": 99985531322676554,
+   "reference": 99985531756822218,
    "diff_pct": -0.0,
    "tolerance_pct": 0.05,
    "ok": true,
@@ -160,28 +160,28 @@
   },
   {
    "check": "accounts scanned vs XRPScan AccountRoot count (nightly)",
-   "value": 8387488,
-   "reference": 8385918,
-   "diff_pct": 0.019,
+   "value": 8389922,
+   "reference": 8388994,
+   "diff_pct": 0.011,
    "tolerance_pct": 1.0,
    "ok": true,
    "unit": "accounts"
   },
   {
    "check": "XRP in account balances + escrowed (ledger Escrow objects) vs ledger total_coins",
-   "value": 99985444407164853,
-   "reference": 99985532030768672,
+   "value": 99985443693462027,
+   "reference": 99985531322676554,
    "diff_pct": -0.0,
    "tolerance_pct": 0.5,
    "ok": true,
    "unit": "drops",
-   "escrow_source": "sum of 14731 XRP Escrow objects in ledger 108647957"
+   "escrow_source": "sum of 14719 XRP Escrow objects in ledger 108669815"
   },
   {
    "check": "XRPScan top-1,000 accounts found in the scan within 5% of XRPScan's nightly balance",
-   "value": 982,
+   "value": 977,
    "reference": 1000,
-   "diff_pct": -1.8,
+   "diff_pct": -2.3,
    "tolerance_pct": 15,
    "ok": true,
    "unit": "accounts"
@@ -219,5 +219,5 @@
    "used_for": "attribution"
   }
  ],
- "runtime_s": 1689
+ "runtime_s": 1412
 }
