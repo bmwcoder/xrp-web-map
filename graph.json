@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-11-30T05:29:15-05:00",
+  "updated": "2026-11-30T07:33:42-05:00",
   "version": 3
  },
  "nodes": [
@@ -108216,8 +108216,8 @@
   {
    "from": "robinhood",
    "to": "rlusd",
-   "label": "Robinhood (chain) is listed among the NYDFS-approved RLUSD networks in the Deloitte-examined October 2026 RLUSD reserve report (report dates Oct 13 and Oct 30, 2026; report dated Nov 23, 2026); it was not in the September 2026 report's list",
-   "grade": "A",
+   "label": "RLUSD network listing: Robinhood chain (per Ripple report): Robinhood Chain is on the NYDFS-approved RLUSD network list in Ripple's October 2026 RLUSD reserve report (Deloitte examination dated Nov 23, 2026); not on the September 2026 list; a chain listing, not a Robinhood company statement or app availability",
+   "grade": "B",
    "strength": 3,
    "key": false,
    "source": "https://cdn.sanity.io/files/ior4a5y3/production/cde668014d46ea16250f8eda81d4785b87f31105.pdf/RLUSD_Attestation_Report_-_October_2026%20Final.pdf",
