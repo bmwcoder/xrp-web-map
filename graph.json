@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-11-29T11:35:19-05:00",
+  "updated": "2026-11-29T21:31:10-05:00",
   "version": 3
  },
  "nodes": [
@@ -32495,6 +32495,44 @@
     "https://www.sec.gov/comments/S7-2026-27/s7202627-1103739-3883526.pdf"
    ],
    "added": "2026-11-29T11:33:30-05:00"
+  },
+  {
+   "id": "webull",
+   "label": "Webull",
+   "type": "company",
+   "handle": "",
+   "summary": "US retail broker. Its own Supported Investments FAQ (read 2026-11-29) names Ripple (XRP) among cryptocurrencies available for trading; the current list is also viewable in the Webull or Webull Pay app and may vary by location and account eligibility.",
+   "grade": "A",
+   "sources": [
+    "https://www.webull.com/help/faq/11093-Supported-Investments"
+   ],
+   "added": "2026-11-29T21:29:30-05:00"
+  },
+  {
+   "id": "interactive-brokers",
+   "label": "Interactive Brokers",
+   "type": "company",
+   "handle": "",
+   "summary": "Interactive Brokers LLC (US). Its crypto FAQ lists XRP (Ripple) as tradable via zerohash (not Paxos). The products page names Ripple among tradable tokens. The Jul 14, 2026 release (URL dated 7-15-26) lists Ripple (XRP) as already available via zerohash. Crypto-token trading is not allowed for the IB-AU, IB-CAN, IB-IE, IB-IN, IB-JP and IB-SG entities.",
+   "grade": "A",
+   "sources": [
+    "https://www.interactivebrokers.com/support/faq/content/trade-cryptocurrencies-through-interactive-brokers-27273598",
+    "https://www.interactivebrokers.com/en/trading/products-cryptocurrencies.php",
+    "https://www.interactivebrokers.com/en/general/about/mediaRelations/7-15-26.php"
+   ],
+   "added": "2026-11-29T21:29:30-05:00"
+  },
+  {
+   "id": "pat-dtcc-12609849",
+   "label": "DTCC Digital patent US 12,609,849 B2",
+   "type": "event",
+   "handle": "",
+   "summary": "US 12,609,849 B2 (app 18/369,499 filed 2023-09-18, granted 2026-04-21), assignee DTCC Digital US Inc, inventors George Daniel Doney and Dennis O'Connell; continuation-in-part chain back to a 2016 provisional (62/388,333). Ledger-agnostic multi-network transaction routing. 'Ripple' appears twice, both in one worked example (Stellar DLT -> Ripple DLT System); XRP and XRPL 0 times; Ethereum named 3 times as an example network. Mention is illustrative, not adoption.",
+   "grade": "A",
+   "sources": [
+    "https://patents.google.com/patent/US12609849B2/en"
+   ],
+   "added": "2026-11-29T21:29:30-05:00"
   }
  ],
  "edges": [
@@ -108218,6 +108256,72 @@
    "source": "https://x.com/xrpcafe/status/2126598823493468446",
    "side": "neutral",
    "added": "2026-11-29T11:33:30-05:00"
+  },
+  {
+   "from": "fidelityda",
+   "to": "xrp",
+   "label": "Fidelity Crypto tradable list on Fidelity's own help and product pages (read 2026-11-29) is AAVE, BTC, ETH, FIDD, LINK, LTC, SOL and UNI; XRP is not listed, and no XRP-specific exclusion reason is stated",
+   "grade": "A",
+   "strength": 2,
+   "key": false,
+   "source": "https://www.fidelity.com/crypto/help/account-basics/fidelity-crypto",
+   "side": "neutral",
+   "added": "2026-11-29T21:29:30-05:00"
+  },
+  {
+   "from": "morgan-stanley",
+   "to": "xrp",
+   "label": "E*TRADE from Morgan Stanley crypto spot list on its own crypto account and FAQ pages (read 2026-11-29) is Bitcoin, Ethereum and Solana only, via zerohash; XRP is not listed, and no XRP-specific exclusion reason is stated",
+   "grade": "A",
+   "strength": 2,
+   "key": false,
+   "source": "https://us.etrade.com/what-we-offer/our-accounts/crypto",
+   "side": "neutral",
+   "added": "2026-11-29T21:29:30-05:00"
+  },
+  {
+   "from": "webull",
+   "to": "xrp",
+   "label": "Webull's own Supported Investments FAQ (read 2026-11-29) names Ripple (XRP) among cryptocurrencies available for trading; the current list is also in the app and may vary by location and account eligibility",
+   "grade": "A",
+   "strength": 3,
+   "key": false,
+   "source": "https://www.webull.com/help/faq/11093-Supported-Investments",
+   "side": "supports",
+   "added": "2026-11-29T21:29:30-05:00"
+  },
+  {
+   "from": "sofi",
+   "to": "xrp",
+   "label": "SoFi Crypto's own support page (read 2026-11-29) lists XRP among 40 tradable cryptocurrencies; a companion transfer page lists XRP deposits on the XRP Ledger (memo required)",
+   "grade": "A",
+   "strength": 3,
+   "key": false,
+   "source": "https://support.sofi.com/hc/en-us/articles/what-cryptocurrencies-are-available-to-trade",
+   "side": "supports",
+   "added": "2026-11-29T21:29:30-05:00"
+  },
+  {
+   "from": "interactive-brokers",
+   "to": "xrp",
+   "label": "Interactive Brokers LLC lists XRP (Ripple) as a tradable crypto token via zerohash (not via Paxos) on its own FAQ and products page (read 2026-11-29); the Jul 14, 2026 release (7-15-26 page) already lists Ripple (XRP) via zerohash. IB-AU, IB-CAN, IB-IE, IB-IN, IB-JP and IB-SG entities are excluded from crypto-token trading",
+   "grade": "A",
+   "strength": 3,
+   "key": false,
+   "source": "https://www.interactivebrokers.com/support/faq/content/trade-cryptocurrencies-through-interactive-brokers-27273598",
+   "side": "supports",
+   "added": "2026-11-29T21:29:30-05:00"
+  },
+  {
+   "from": "dtcc",
+   "to": "pat-dtcc-12609849",
+   "label": "DTCC Digital US Inc is assignee of US 12,609,849 B2, which names 'Ripple DLT System' only as the destination in one illustrative Stellar-to-Ripple routing example; no XRP or XRPL; ledger-agnostic (granted 2026-04-21)",
+   "grade": "A",
+   "strength": 1,
+   "key": false,
+   "source": "https://patents.google.com/patent/US12609849B2/en",
+   "side": "neutral",
+   "added": "2026-11-29T21:29:30-05:00"
   }
  ]
 }
